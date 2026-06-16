@@ -1,0 +1,1 @@
+# k_sebe_beregno_planing
