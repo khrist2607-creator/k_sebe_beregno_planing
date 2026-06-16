@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бережный планировщик для мам</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Бережный планировщик</p>
+        <h1>Сегодня можно мягче</h1>
+      </div>
+      <button class="secondary-button" type="button">Настроение дня</button>
+    </header>
+
+    <main class="planner-layout" aria-label="Основной интерфейс">
+      <aside class="panel left-panel" aria-label="Неделя">
+        <section class="card week-card">
+          <div class="section-heading">
+            <h2>Неделя</h2>
+            <span class="soft-badge">12-18 июня</span>
+          </div>
+
+          <div class="week-days" aria-label="Быстрый выбор дня">
+            <button class="day-button active" type="button">
+              <span>Пн</span>
+              <strong>4</strong>
+            </button>
+            <button class="day-button" type="button">
+              <span>Вт</span>
+              <strong>3</strong>
+            </button>
+            <button class="day-button" type="button">
+              <span>Ср</span>
+              <strong>5</strong>
+            </button>
+            <button class="day-button" type="button">
+              <span>Чт</span>
+              <strong>2</strong>
+            </button>
+            <button class="day-button" type="button">
+              <span>Пт</span>
+              <strong>4</strong>
+            </button>
+            <button class="day-button" type="button">
+              <span>Сб</span>
+              <strong>1</strong>
+            </button>
+            <button class="day-button" type="button">
+              <span>Вс</span>
+              <strong>0</strong>
+            </button>
+          </div>
+        </section>
+
+        <section class="card counters-card">
+          <h2>Счетчики</h2>
+          <div class="counter-list">
+            <div class="counter-item">
+              <span>Главные</span>
+              <strong>2/3</strong>
+            </div>
+            <div class="counter-item">
+              <span>Критичные</span>
+              <strong>1</strong>
+            </div>
+            <div class="counter-item">
+              <span>Можно перенести</span>
+              <strong>5</strong>
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <section class="panel center-panel" aria-label="День">
+        <section class="card day-card">
+          <div class="day-header">
+            <div>
+              <p class="eyebrow">Понедельник</p>
+              <h2>План на сегодня</h2>
+            </div>
+            <span class="date-chip">15 июня</span>
+          </div>
+
+          <div class="resource-block" aria-label="Уровень ресурса">
+            <h3>Сколько сил сейчас?</h3>
+            <div class="resource-options">
+              <label class="resource-option">
+                <input type="radio" name="resource" value="low">
+                <span>Мало</span>
+              </label>
+              <label class="resource-option">
+                <input type="radio" name="resource" value="medium" checked>
+                <span>Средне</span>
+              </label>
+              <label class="resource-option">
+                <input type="radio" name="resource" value="high">
+                <span>Хорошо</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="care-actions" aria-label="Быстрые бережные действия">
+            <button class="care-button heavy" type="button">Мне тяжело</button>
+            <button class="care-button enough" type="button">Сегодня уже достаточно</button>
+            <button class="care-button evening" type="button">Освободить вечер</button>
+          </div>
+        </section>
+
+        <section class="card task-section">
+          <div class="section-heading">
+            <h2>Главное сегодня</h2>
+            <span class="soft-badge">до 3 задач</span>
+          </div>
+
+          <div class="task-list">
+            <article class="task-item main-task">
+              <label class="task-check">
+                <input type="checkbox">
+                <span></span>
+              </label>
+              <div>
+                <h3>Записать ребенка к врачу</h3>
+                <p>Здоровье · высокий приоритет</p>
+              </div>
+            </article>
+            <article class="task-item main-task">
+              <label class="task-check">
+                <input type="checkbox">
+                <span></span>
+              </label>
+              <div>
+                <h3>Оплатить кружок</h3>
+                <p>Дети · средний приоритет</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="card task-section">
+          <div class="section-heading">
+            <h2>Остальные задачи дня</h2>
+            <button class="text-button" type="button">Разобрать</button>
+          </div>
+
+          <div class="task-list compact">
+            <article class="task-item">
+              <label class="task-check">
+                <input type="checkbox">
+                <span></span>
+              </label>
+              <div>
+                <h3>Купить продукты</h3>
+                <p>Дом · низкий приоритет</p>
+              </div>
+            </article>
+            <article class="task-item">
+              <label class="task-check">
+                <input type="checkbox">
+                <span></span>
+              </label>
+              <div>
+                <h3>Ответить воспитателю</h3>
+                <p>Дети · критичная</p>
+              </div>
+            </article>
+          </div>
+
+          <label class="quick-add">
+            <span>+</span>
+            <input type="text" placeholder="Новое дело..." aria-label="Быстро добавить задачу">
+          </label>
+        </section>
+      </section>
+
+      <aside class="panel right-panel" aria-label="Обзор">
+        <section class="card reminder-card">
+          <h2>Пора записаться</h2>
+          <p>Педиатр, стоматолог, бассейн. Все важное можно собрать здесь и не держать в голове.</p>
+          <button class="primary-button" type="button">Посмотреть</button>
+        </section>
+
+        <section class="card balance-card">
+          <div class="section-heading">
+            <h2>Баланс недели</h2>
+            <span class="soft-badge mint">бережно</span>
+          </div>
+          <div class="balance-meter" aria-label="Баланс недели">
+            <span style="width: 64%;"></span>
+          </div>
+          <div class="balance-grid">
+            <div>
+              <strong>18</strong>
+              <span>дел</span>
+            </div>
+            <div>
+              <strong>6</strong>
+              <span>переносов</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>паузы</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card daily-review">
+          <h2>Ежедневный обзор</h2>
+          <p>Сегодня лучше оставить только самое нужное: одну важную запись, бытовую задачу и время без обязательств вечером.</p>
+        </section>
+
+        <section class="support-messages" aria-label="Поддерживающие сообщения">
+          <article class="support-message">
+            <p>Ты не обязана успевать все, чтобы день считался хорошим.</p>
+          </article>
+          <article class="support-message">
+            <p>Если сил мало, план можно уменьшить. Это тоже забота.</p>
+          </article>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <div class="modal-overlay is-hidden" aria-hidden="true">
+    <section class="task-modal" role="dialog" aria-modal="true" aria-labelledby="task-modal-title">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Задача</p>
+          <h2 id="task-modal-title">Создать или изменить</h2>
+        </div>
+        <button class="icon-button" type="button" aria-label="Закрыть окно">×</button>
+      </div>
+
+      <form class="task-form">
+        <label class="form-field">
+          <span>Название</span>
+          <input type="text" name="title" placeholder="Например, купить подгузники">
+        </label>
+
+        <label class="form-field">
+          <span>Дата</span>
+          <input type="date" name="date">
+        </label>
+
+        <label class="form-field">
+          <span>Категория</span>
+          <select name="category">
+            <option>Дети</option>
+            <option>Здоровье</option>
+            <option>Дом</option>
+            <option>Покупки</option>
+            <option>Документы</option>
+            <option>Работа</option>
+            <option>Учеба</option>
+            <option>Семья</option>
+            <option>Финансы</option>
+            <option>Красота</option>
+            <option>Отдых</option>
+            <option>Личное</option>
+          </select>
+        </label>
+
+        <fieldset class="priority-field">
+          <legend>Приоритет</legend>
+          <div class="priority-options">
+            <label>
+              <input type="radio" name="priority" value="high">
+              <span>Высокий</span>
+            </label>
+            <label>
+              <input type="radio" name="priority" value="medium" checked>
+              <span>Средний</span>
+            </label>
+            <label>
+              <input type="radio" name="priority" value="low">
+              <span>Низкий</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="checkbox-grid">
+          <label class="large-check">
+            <input type="checkbox" name="is-main">
+            <span></span>
+            главная задача
+          </label>
+          <label class="large-check">
+            <input type="checkbox" name="is-critical">
+            <span></span>
+            критичная задача
+          </label>
+          <label class="large-check">
+            <input type="checkbox" name="is-recurring">
+            <span></span>
+            цикличная задача
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span>Период цикла (в днях)</span>
+          <input type="number" name="cycle-period" min="1" placeholder="7">
+        </label>
+
+        <div class="modal-actions">
+          <button class="primary-button" type="submit">Сохранить</button>
+          <button class="secondary-button" type="button">Отмена</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
